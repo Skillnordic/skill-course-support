@@ -1,0 +1,60 @@
+name: Report a fault
+description: Something in Skill Course does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Do not write names, e-mail addresses, connection keys or other personal data here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you see, and what you expected to see.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: The page or tool, and what you did before it happened.
+      placeholder: "1. Open ...\n2. Click ...\n3. ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      options:
+        - Conversation exercise
+        - Quiz or learning game
+        - Study companion
+        - Course builder
+        - Skill blocks
+        - Settings or connection
+        - Other
+  - type: input
+    id: moodle
+    attributes:
+      label: Moodle version
+      description: Site administration → Notifications shows it at the bottom.
+      placeholder: "5.1"
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Skill Course version
+      description: Site administration → Plugins → Plugins overview, on the line for Skill Course.
+      placeholder: "1.3.0"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: "Chrome on Windows, the Moodle app on iPhone ..."
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag a screenshot here. Remove names and personal data first.

@@ -1,0 +1,18 @@
+name: Ask a question or suggest something
+description: A question about Skill Course, or an idea for a new version.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Do not write names, e-mail addresses, connection keys or other personal data here.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or idea
+    validations:
+      required: true
+  - type: input
+    id: moodle
+    attributes:
+      label: Moodle version
+      placeholder: "5.1"

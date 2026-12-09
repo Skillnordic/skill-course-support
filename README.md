@@ -5,7 +5,8 @@ Learning tools from Skill Nordic inside Moodle courses: conversation exercises w
 This repository holds the documentation, the terms of sale and the issue tracker for Skill Course (`mod_skill`). The code is not here.
 
 - **Report a fault or ask a question:** [Issues](https://github.com/Skillnordic/skill-course-support/issues)
-- **Terms of sale:** coming soon
+- **Terms of sale:** [TERMS.md](TERMS.md)
+- **Data processing agreement:** [DPA.md](DPA.md)
 
 ## Requirements
 

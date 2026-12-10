@@ -1,12 +1,16 @@
+# Skill Course and Skill Portal
+
+This repository holds the documentation, the terms of sale and the issue tracker for two Moodle plugins from Skill Nordic: **Skill Course** (`mod_skill`) and **Skill Portal** (`local_skillportal`). The code is not here. Both are sold through [Moodle Marketplace](https://marketplace.moodle.com), one by one. Each works without the other.
+
+- **Report a fault or ask a question:** [Issues](https://github.com/Skillnordic/skill-course-support/issues), for both plugins. Say which plugin it is about.
+- **Terms of sale:** [TERMS.md](TERMS.md), the same terms for both plugins.
+- **Data processing agreement:** [data processing agreement](https://www.skillnordic.no/terms/data-processing-agreement/), for both plugins.
+
+Skill Course is described first. [Skill Portal](#skill-portal) has its own section further down.
+
 # Skill Course
 
 Learning tools from Skill Nordic inside Moodle courses: conversation exercises with a voice, quizzes and learning games, simulators, a study companion that answers from the course, a course builder, and Skill blocks for the text editor. Sold through [Moodle Marketplace](https://marketplace.moodle.com).
-
-This repository holds the documentation, the terms of sale and the issue tracker for Skill Course (`mod_skill`). The code is not here.
-
-- **Report a fault or ask a question:** [Issues](https://github.com/Skillnordic/skill-course-support/issues)
-- **Terms of sale:** [TERMS.md](TERMS.md)
-- **Data processing agreement:** [data processing agreement](https://www.skillnordic.no/terms/data-processing-agreement/)
 
 ## Requirements
 
@@ -63,6 +67,42 @@ The plugin only sends what each tool needs: a pseudonymous user id (never the Mo
 
 Download the new zip file from Moodle Marketplace and install it the same way. Your settings and content are kept.
 
+# Skill Portal
+
+Skill Portal shapes a Moodle site with what an organisation has made in Skill Nordic. It does not use AI and does not use AI credits.
+
+- **The site from the site builder:** colours, fonts, logo, top menu, the home page, My courses, the course pages and the login page.
+- **The teacher panel:** one page where teachers and leaders see which students need contact, what is waiting to be graded, and the classes they follow up.
+- **The intranet** for staff: messages, yearly tasks, surveys, meetings, a handbook, documentation, and reports of deviations with follow-up.
+- **Classrooms:** a class page for each class, with class courses and forums.
+- **Workshop tools:** a link to presentations made in Skill Nordic.
+
+## Requirements
+
+- Moodle 4.5 to 5.3.
+- A Skill Nordic subscription for Skill Portal. Buy it in Moodle Marketplace.
+- Skill Course is not needed. Skill Portal has its own connection to Skill Nordic. If Skill Course is installed and connected, Skill Portal uses the same key, so you connect once.
+- The Moodle server must reach `https://www.skillnordic.no` over HTTPS.
+
+## Plan
+
+There is one plan, and all parts are included. The first 14 days are a free trial. The price is shown in Moodle Marketplace. For refunds, see point 7 in the [terms of sale](TERMS.md).
+
+## Install and connect
+
+1. Download the zip file from Moodle Marketplace.
+2. Go to *Site administration → Plugins → Install plugins*, and upload the zip file. Or unzip it, put the folder `skillportal` in `local/`, and go to *Site administration → Notifications*.
+3. Press *Connect to Skill* on *Site administration → Plugins → Local plugins → Skill Portal*. Skip this if Skill Course is installed and connected.
+4. Publish the site in the site builder in your account on www.skillnordic.no. Skill Portal fetches it within ten minutes, or at once with *Fetch now* on the settings page.
+
+## When the subscription ends
+
+The parts keep working for 14 days after the end of the last paid period or the free trial. Then they are turned off. Courses, users, enrolments and grades are never changed.
+
+## Your data in Skill Portal
+
+Skill Portal fetches the published site and the status of each part from Skill Nordic every ten minutes, and stores them in Moodle. It sends the address of the site, and which parts are in use. No data about users is sent, except when a user opens the site builder or the workshop tools: then the user's e-mail address and language go to Skill Nordic, so the user is signed in there. The teacher panel sends nothing about students. If an administrator connects the intranet to a Microsoft Teams channel, the title, the author's name and a short excerpt of new messages and meetings are sent to that channel. Moodle's privacy registry lists the details.
+
 ## Licence
 
-Skill Course is free software under the GNU General Public License, version 3 or later. © 2026 Skill Nordic AS.
+Skill Course and Skill Portal are free software under the GNU General Public License, version 3 or later. © 2026 Skill Nordic AS.

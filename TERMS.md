@@ -18,7 +18,7 @@ These terms apply from 9 December 2026.
 
 **8. Support.** We answer questions and fix faults reported on the [issue tracker](https://github.com/Skillnordic/skill-course-support/issues) or by e-mail to support@skillnordic.no. We aim to answer within two working days. Support covers the plugin and Skill Nordic's tools, on the Moodle versions the plugin lists. It does not cover changes you make to the code, or other plugins.
 
-**9. Your data.** Skill Nordic processes personal data on behalf of your organisation. By buying a plan, you enter into our [data processing agreement](DPA.md), which forms part of these terms. The [README](README.md#your-data) and Moodle's privacy registry describe what the plugin sends. If your organisation needs its own agreement, write to support@skillnordic.no. Moodle Marketplace handles your order and payment, and its own terms apply to that.
+**9. Your data.** Skill Nordic processes personal data on behalf of your organisation. By buying a plan, you enter into our [data processing agreement](https://www.skillnordic.no/terms/data-processing-agreement/), which forms part of these terms. The [README](README.md#your-data) and Moodle's privacy registry describe what the plugin sends. If your organisation needs its own agreement, write to support@skillnordic.no. Moodle Marketplace handles your order and payment, and its own terms apply to that.
 
 **10. Fair use.** The tools may not be used for content that breaks the law or the usage policies of our AI providers.
 

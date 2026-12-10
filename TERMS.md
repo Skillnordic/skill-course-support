@@ -1,6 +1,6 @@
 # Skill Course and Skill Portal: Terms of Sale
 
-These terms apply from 9 December 2026. They apply to both Skill Course and Skill Portal. Where a point applies to only one of them, it says so.
+These terms apply from 10 December 2026. They apply to both Skill Course and Skill Portal. Where a point applies to only one of them, it says so.
 
 **1. Who we are.** Skill Course and Skill Portal are sold by Skill Nordic AS, organisation number 938 690 421, Oksebakkveien 35, 8016 Bodø, Norway. Contact: support@skillnordic.no.
 

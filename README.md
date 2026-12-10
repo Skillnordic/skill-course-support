@@ -1,12 +1,12 @@
 # Skill Course
 
-Learning tools from Skill Nordic inside Moodle courses: conversation exercises with a voice, quizzes and learning games, a study companion that answers from the course, a course builder, and Skill blocks for the text editor. Sold through [Moodle Marketplace](https://marketplace.moodle.com).
+Learning tools from Skill Nordic inside Moodle courses: conversation exercises with a voice, quizzes and learning games, simulators, a study companion that answers from the course, a course builder, and Skill blocks for the text editor. Sold through [Moodle Marketplace](https://marketplace.moodle.com).
 
 This repository holds the documentation, the terms of sale and the issue tracker for Skill Course (`mod_skill`). The code is not here.
 
 - **Report a fault or ask a question:** [Issues](https://github.com/Skillnordic/skill-course-support/issues)
 - **Terms of sale:** [TERMS.md](TERMS.md)
-- **Data processing agreement:** [DPA.md](DPA.md)
+- **Data processing agreement:** [data processing agreement](https://www.skillnordic.no/terms/data-processing-agreement/)
 
 ## Requirements
 
@@ -17,6 +17,17 @@ This repository holds the documentation, the terms of sale and the issue tracker
 ## Plans
 
 All tools are included in every plan. The plans differ only in how many AI credits you get each month. AI use in every tool is drawn from one shared pool of credits. If you run out, you can buy extra credits in Moodle Marketplace. They last for the rest of the month.
+
+| Plan | AI credits |
+|---|---|
+| Free trial | 300 AI credits (free trial account) |
+| Plan S | 1,500 AI credits every month |
+| Plan M | 3,000 AI credits every month |
+| Plan L | 6,000 AI credits every month |
+| Plan XL | 10,000 AI credits every month |
+| Extra AI credits | 1,000 extra AI credits for the rest of the current month |
+
+The prices are shown in Moodle Marketplace. For refunds, see point 7 in the [terms of sale](TERMS.md).
 
 ## Install
 

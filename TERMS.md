@@ -1,8 +1,10 @@
 # Skill Course and Skill Portal: Terms of Sale
 
-These terms apply from 10 December 2026. They apply to both Skill Course and Skill Portal. Where a point applies to only one of them, it says so.
+Version 3. Applies from 16 December 2026.
 
-**1. Who we are.** Skill Course and Skill Portal are sold by Skill Nordic AS, organisation number 938 690 421, Oksebakkveien 35, 8016 Bodø, Norway. Contact: support@skillnordic.no.
+These terms apply when you buy Skill Course or Skill Portal through the Moodle Marketplace, or start a free trial of Skill Portal. Skill Course and Skill Portal are sold to businesses and institutions, not to private consumers. By completing a purchase or starting a free trial, you accept these terms. They apply to both plugins. Where a point applies to only one of them, it says so.
+
+**1. Who we are.** Skill Course and Skill Portal are sold by Skill Nordic AS, organisation number 938 690 421, Oksebakkveien 35, 8016 Bodø, Norway. Contact: support@skillnordic.no. “You” means the business, school or other institution that buys Skill Course or Skill Portal.
 
 **2. What you buy.** Skill Course and Skill Portal are sold separately. Each is a monthly subscription for one organisation, and each works without the other.
 
@@ -22,14 +24,14 @@ These terms apply from 10 December 2026. They apply to both Skill Course and Ski
 
 Your account with Skill Nordic is kept, so you can subscribe again at any time.
 
-**7. Refunds.**
+**7. Refunds.** Because Skill Course and Skill Portal are sold to businesses and institutions, consumer rules on withdrawal do not apply.
 
 - **Skill Course.** You can ask for a full refund within 14 days of the first purchase of a plan, as long as your organisation has used less than 10 % of the AI credits in that plan. Write to support@skillnordic.no with your order number. We check the use in your account and answer within two working days. After 14 days, or when 10 % or more of the credits have been used, the first purchase is not refunded. Renewals and extra AI credits are not refunded. You can always cancel before the next renewal.
 - **Skill Portal.** The first 14 days are a free trial, so you can try all parts before you pay. You can ask for a full refund of the first payment within 7 days of that payment. Write to support@skillnordic.no with your order number. We answer within two working days. Later payments are not refunded. You can always cancel before the next renewal.
 
 **8. Support.** We answer questions and fix faults reported on the [issue tracker](https://github.com/Skillnordic/skill-course-support/issues) or by e-mail to support@skillnordic.no. We aim to answer within two working days. Support is the same for Skill Course and Skill Portal. It covers the plugins and Skill Nordic's tools and services, on the Moodle versions each plugin lists. It does not cover changes you make to the code, or other plugins.
 
-**9. Your data.** Skill Nordic processes personal data on behalf of your organisation. By buying a plan or starting a free trial, you enter into our [data processing agreement](https://www.skillnordic.no/terms/data-processing-agreement/), which forms part of these terms. The [README](README.md#your-data) and Moodle's privacy registry describe what each plugin sends. If your organisation needs its own agreement, write to support@skillnordic.no. Moodle Marketplace handles your order and payment, and its own terms apply to that.
+**9. Your data.** Skill Nordic processes personal data on behalf of your organisation. By buying a plan or starting a free trial, you enter into our [data processing agreement](https://www.skillnordic.no/terms/data-processing-agreement/), which forms part of these terms. The [README](https://github.com/Skillnordic/skill-course-support#your-data) and Moodle's privacy registry describe what each plugin sends. If your organisation needs its own agreement, write to support@skillnordic.no. Moodle Marketplace handles your order and payment, and its own terms apply to that.
 
 **10. Fair use.** Skill Course and Skill Portal may not be used for content that breaks the law. Skill Course may not be used for content that breaks the usage policies of our AI providers.
 
